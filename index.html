@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formularios</title>
+</head>
+<body>
+    <header>
+        <H2>Formulário</H2>
+    </header>
+
+    <main>
+
+        <!-- form: é o container principal do formulario. ele guarda todos os campos do formulario
+        Action: esse atributo define o destino dos dados do formulario -->
+
+        <form action="">
+            <fieldset>
+                <legend>Preencha os campos abaixo</legend>
+                
+                <div>
+                    <!-- label-->
+                <label for="Nome">Nome:</label>                
+                <!--input-->
+                <input type="text" name="Nome" id="Nome"/>
+                </div>
+
+
+                <div>
+
+                <label for="email">E-mail:</label>
+                <input type="email" name="email" id="email" placeholder="exemplo@email.com">
+
+                </div>
+
+                <Div>
+                    
+                    <label for="senha">senha:</label>
+                    <input type="password" name="senha" id="senha">
+
+                </Div>
+
+                <div>
+                    
+                <label for="dataDeNascimento">Data de Nascimento:</label>
+                <input type="date" name="dataDeNascimento" id="dataDeNascimento">
+                    
+                </div>
+
+                <div>
+                    <label for="nomeDaMae">Nome da Mãe</label>
+                    <input type="text" name="nomeDaMae" id="nomeDaMae">
+                </div>
+
+                <div>
+
+                    <label for="estado">Estados:</label>
+
+                    <select name="estado" id="estado">
+                        <option value="AC">AC</option>
+                        <option value="RJ">RJ</option>
+                        <option value="SP">SP</option>
+                        <option value="ES">ES</option>
+                    </select>
+
+                </div>
+
+                <div>
+
+                 <label for="tamanho">tamanho de roupa</label>
+
+                 <select name="tamanho" id="tamanho">
+                    <option value="p">P</option>
+                    <option value="m">M</option>
+                    <option value="g">G</option>
+                    <option value="gg">GG</option>
+                 </select>
+
+
+                    
+                </div>
+
+            <!-- CHECKBOX -->
+            </fieldset>
+
+            <fieldset>
+                <legend>Monte o seu açai:</legend>
+                <input type="checkbox" name="leitepo" id="leitepo" checked>
+                <label for="leitepo">Leite em pó</label>
+
+                
+                <input type="checkbox" name="granula" id="granula">
+                <label for="granula">Granulado</label>
+
+                <input type="checkbox" name="mousse" id="mousse">
+                <label for="mousse">Mousse</label>
+
+            </fieldset>
+
+            <fieldset>
+                  <legend>Selecione o que voce deseja</legend>
+
+                  <input type="checkbox">
+
+            </fieldset>
+
+            <fieldset>
+
+                <!-- O input do tipo radio, precisam trabalhar em grupo. E o grupo é definido através do atributo "name" , todos os "name" precisam ser o mesmo. -->
+              <legend>Selecione o seu Gênero</legend>
+                
+              <input type="radio" name="masculino" id="masculino">
+              <label for="masculino">Masculino</label>
+
+              
+              <input type="radio" name="masculino" id="feminino">
+              <label for="feminino">Masculino</label>
+
+              
+              <input type="radio" name="masculino" id="nãoinfromar">
+              <label for="nãoInfromar">Prefiro não informar</label>
+
+
+            </fieldset>
+
+        </form>
+
+    </main>
+</body>
+</html>
